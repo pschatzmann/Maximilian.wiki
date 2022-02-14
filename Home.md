@@ -1,1 +1,1 @@
-Welcome to the Maximilian wiki!
+[Maximilian on Microcontrollers](https://github.com/pschatzmann/Maximilian/wiki/Maximilian-on-Microcontrollers)
