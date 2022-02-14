@@ -60,7 +60,7 @@ void setup() {
 ...
 }
 ```
-
+Please note that the system is allocating an array of floats when the data is loaded. So the file size that can be processed is very limited! 
 
 
 
