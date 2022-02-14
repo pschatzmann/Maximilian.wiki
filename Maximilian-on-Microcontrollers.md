@@ -1,7 +1,37 @@
 ## Limited RAM
-Microcontrollers usually have only a __limited amount of RAM__. The initial implementation of Maximilian was using an array of doubles to represent the audio data. I extended the logic a bit so that the framwork uses maxi_float_t and it is up to you to choose which typedef is relevant for your. On Arduino we use typedef float maxi_float_t! 
+Microcontrollers usually have only a __limited amount of RAM__. The initial implementation of Maximilian was using an array of doubles to represent the audio data. I extended the logic a bit so that the framwork uses maxi_float_t and it is up to you to choose which typedef is relevant for your. On Arduino we use ```typedef float maxi_float_t;```! 
 
 This definition can be found in the new maximilian_types.h file.
+
+## Output of Audio
+
+We use the Arduino Audio Tools Library to output the sound. First you need to select the Audio Sink which you assign the the Maximilian class:
+
+```
+// Define Arduino output
+AudioKitStream out;
+Maximilian maximilian(out);
+```
+
+The audio is defined - as usual - in the play method:
+```
+void play(double *output) {
+    output[0]=mySine.sinewave(440);
+    output[1]=output[0];
+}
+```
+
+
+Finally we need to implement the Arduino Loop. Here we just call  copy();
+```
+// Arduino loop
+void loop() {
+    maximilian.copy();
+}
+```
+
+
+
 
 ## Files
 
@@ -26,6 +56,8 @@ void setup() {
     //load in your samples: beat2.wav is too big - but snare.wav will work
     //beats.load("/sdcard/Maximilian/beat2.wav");
     beats.load("/sdcard/Maximilian/snare.wav");
+...
+}
 ```
 
 
