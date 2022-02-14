@@ -35,7 +35,7 @@ void loop() {
 
 ## Files
 
-The second source of troubles is the use of files. For the examples I was using an ESP32 and here things are as follows:
+The second source of troubles is the use of files. For the examples I was using an ESP32 with a MMC SD drive and here things are as follows:
 - You need to initialize and mount the SD drive.
 - After that you can process the files under the mount point (which is /sdcard by default)
 
