@@ -5,7 +5,7 @@ This definition can be found in the new maximilian_types.h file.
 
 ## Output of Audio
 
-We use the Arduino Audio Tools Library to output the sound. First you need to select the Audio Sink which you assign the the Maximilian class:
+We use the [Arduino Audio Tools](https://github.com/pschatzmann/arduino-audio-tools) Library to output the sound. First you need to select the Audio Sink which you assign the the Maximilian class:
 
 ```
 // Define Arduino output
