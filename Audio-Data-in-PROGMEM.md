@@ -1,6 +1,6 @@
 ## Audio Data in PROGMEM
 
-The only way for microcontrollers to store bigger audio samples is to move them into __flash program memory__. So the code will look as follows:
+The only way for microcontrollers to store bigger audio samples is to move them into __flash program memory__. On an ESP32 this is achieved by declaring an __array as const_. So the code will look as follows:
 
 ```
 // const data will be stored in PROGMEM
