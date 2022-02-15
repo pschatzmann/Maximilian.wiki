@@ -11,6 +11,10 @@ The audio samples were also stored in a std::vector. The disadvantage of this is
 We use the [Arduino Audio Tools](https://github.com/pschatzmann/arduino-audio-tools) Library to output the sound. First you need to select the Audio Sink which you assign the the Maximilian class. In the example below we use ```AudioKitStream``` as output:
 
 ```
+#include "AudioTools.h"
+#include "AudioLibs/MaximilianDSP.h"
+#include "AudioLibs/AudioKit.h"
+
 // Define Arduino output
 AudioKitStream out;
 Maximilian maximilian(out);
