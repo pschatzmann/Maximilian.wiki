@@ -1,3 +1,19 @@
+## Audio Data in PROGMEM
+
+The only way to store bigger samples is to store them in flash program memory. So the code will look as follows:
+
+```
+// const data will be stored in PROGMEM
+const static float audio[] = {1.0,0,....};
+maxiSample beats;
+
+void setup() {
+   beats.setSample(audio);
+...
+}
+```
+
+
 The audio wav files that have been used in the [examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-maximilian) can be found [here](https://github.com/pschatzmann/Maximilian/tree/master/doc/resources)
 
 ## Conversion into Header Files
