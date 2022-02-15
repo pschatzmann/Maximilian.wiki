@@ -1,6 +1,6 @@
 ## Audio Data in PROGMEM
 
-The only way for microcontrollers to store bigger audio samples is to store them in flash program memory. So the code will look as follows:
+The only way for microcontrollers to store bigger audio samples is to store them in __flash program memory__. So the code will look as follows:
 
 ```
 // const data will be stored in PROGMEM
