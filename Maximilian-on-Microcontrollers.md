@@ -62,20 +62,6 @@ void setup() {
 ```
 Please note that the system is allocating an array of floats when the data is loaded. So the file size that can be processed is very limited! 
 
-## Audio Data in PROGMEM
-
-The only way to store bigger samples is to store them in flash program memory. So the code will look as follows:
-
-```
-// const data will be stored in PROGMEM
-const static float audio[] = {1.0,0,....};
-maxiSample beats;
-
-void setup() {
-   beats.setSample(audio);
-...
-}
-```
 
 
 
