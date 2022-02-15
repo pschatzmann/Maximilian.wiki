@@ -13,7 +13,7 @@ void setup() {
 }
 ```
 
-
+## WAV Examples
 The audio wav files that have been used in the [examples](https://github.com/pschatzmann/arduino-audio-tools/tree/main/examples/examples-maximilian) can be found [here](https://github.com/pschatzmann/Maximilian/tree/master/doc/resources)
 
 ## Conversion into Header Files
