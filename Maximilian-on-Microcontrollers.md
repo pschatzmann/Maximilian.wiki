@@ -67,7 +67,7 @@ Please note that the system is allocating an array of floats when the data is lo
 The only way to store bigger samples is to store them in program memory. So the code will look as follows:
 
 ```
-// const data will be strored in progmem
+// const data will be stored in PROGMEM
 const static float audio[] = {1.0,0,....};
 maxiSample beats;
 
