@@ -1,4 +1,5 @@
-## Limited RAM
+## Changes to the Original Code
+
 Microcontrollers usually have only a __limited amount of RAM__. The initial implementation of Maximilian was using an array of doubles to represent the audio data. I extended the logic a bit so that the framwork uses ```maxi_float_t``` and it is up to you to choose which typedef is relevant for your. On Arduino we use ```typedef float maxi_float_t;```! 
 
 This definition can be found in the new maximilian_types.h file.
