@@ -3,6 +3,8 @@ Microcontrollers usually have only a __limited amount of RAM__. The initial impl
 
 This definition can be found in the new maximilian_types.h file.
 
+The samples were stored in a std::vector. The disadvantage of this is that it is not possible to use this with bigger samples stored in program memory. I therefore added a small custom vector implementation that accepts the assignment of a const array of floats - w/o additional memory allocations.
+
 ## Output of Audio
 
 We use the [Arduino Audio Tools](https://github.com/pschatzmann/arduino-audio-tools) Library to output the sound. First you need to select the Audio Sink which you assign the the Maximilian class. In the example below we use ```AudioKitStream``` as output:
