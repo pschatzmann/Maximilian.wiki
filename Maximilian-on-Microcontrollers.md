@@ -68,7 +68,7 @@ The only way to store bigger samples is to store them in program memory. So the 
 
 ```
 // const data will be strored in progmem
-const static array<float> audio = {1.0,0,....};
+const static vector<float> audio = {1.0,0,....};
 maxiSample beats;
 
 void setup() {
